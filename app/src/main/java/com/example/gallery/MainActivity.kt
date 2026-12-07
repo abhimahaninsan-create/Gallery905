@@ -239,7 +239,7 @@ fun Viewer(items: List<MediaItem>, start: Int, loader: ImageLoader, onClose: () 
         }
     }
 }
-
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun ZoomableMedia(item: MediaItem, loader: ImageLoader, onZoom: (Boolean) -> Unit) {
     var scale by remember { mutableFloatStateOf(1f) }
